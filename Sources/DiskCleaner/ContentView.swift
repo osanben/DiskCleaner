@@ -408,7 +408,7 @@ final class CleanerViewModel: ObservableObject {
     }
 
     func localizedFormat(_ key: String, _ arguments: CVarArg...) -> String {
-        L10n.format(key, language: language, arguments)
+        L10n.format(key, language: language, arguments: arguments)
     }
 
     func isSelected(_ id: String) -> Bool {
